@@ -44,12 +44,6 @@ public function getFraisForfaitAll() {
     return $resultat->getResult();
 }
 
-
-
-public function getData() {
-    
-}
-
 //=========================================================================
 // Fonction 2 
 // récupère les données BDD dans une fonction getDetails

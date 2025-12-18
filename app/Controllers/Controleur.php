@@ -19,6 +19,60 @@ class Controleur extends BaseController {
 //=====================================================================
 //Fonction index correspondant au Controleur frontal (ou index.php) en MVC libre
 //=====================================================================
+
+private function secureSession()
+{
+    if (session_status() === PHP_SESSION_NONE) {
+        session_start();
+    }
+    $timeout = 1200;
+
+    if (isset($_SESSION['LAST_ACTIVITY']) && (time() - $_SESSION['LAST_ACTIVITY']) > $timeout) {
+        session_unset();
+        session_destroy();
+        redirect()->to('/');
+        exit;
+    }
+    $_SESSION['LAST_ACTIVITY'] = time();
+
+    $cookieName = 'gt_e';
+
+    if (!isset($_SESSION['ticket']) || !isset($_COOKIE[$cookieName])) {
+        $this->generateTicket();
+    } elseif ($_SESSION['ticket'] !== $_COOKIE[$cookieName]) {
+        session_unset();
+        session_destroy();
+        redirect()->to('/');
+        exit;
+    } else {
+        $this->generateTicket();
+    }
+}
+
+private function generateTicket()
+{
+    $cookieName = 'gt_e';
+    $ticket = hash(
+        'sha512',
+        session_id() . microtime(true) . random_int(0, PHP_INT_MAX)
+    );
+
+    setcookie(
+        $cookieName,
+        $ticket,
+        [
+            'expires'  => time() + 1200,
+            'path'     => '/',
+            'secure'   => true,
+            'httponly' => true,
+            'samesite' => 'Strict'
+        ]
+    );
+
+    $_SESSION['ticket'] = $ticket;
+}
+
+
 public function index(){
 
 		if (isset($_POST["libelle"])) {
@@ -107,17 +161,9 @@ public function consultationMois() {
 // Action 1 : Affiche la liste de tous les billets du blog
 public function accueil() {
 	if (session_start()) {
-
-		if (isset($_SESSION['token']) AND isset($_POST['token']) AND !empty($_SESSION['token']) AND !empty($_POST['token'])) {
-			if ($_SESSION['token'] == $_POST['token']) {
-				session_destroy();
-				echo view('vueConnexion');
-			}
-		}
-		else {
-			echo "Erreur de vérification";
-		}
+		session_destroy();
 	}
+	echo view('vueConnexion');
 }
 
 public function renseignement() {
@@ -136,7 +182,9 @@ public function renseignement() {
 
 public function consultation() {
 	$Modele = new \App\Models\Modele();
-	session_start();
+	if (session_status() === PHP_SESSION_NONE) {
+        session_start();
+    }
 	$visiteurId = $_SESSION["idVisiteur"];
 
 	$resultatHF = $Modele->getVisiteHorsForfait($visiteurId);
@@ -146,44 +194,37 @@ public function consultation() {
 	echo view('vueConsultation-Frais', $data);
 }
 
-public function testConnexion() {
-		$Modele = new \App\Models\Modele();
-		
-		$donnees = $Modele->getLoginAndMDP($_POST["ide"], $_POST["passwd"]);
+public function testConnexion()
+{
+    $this->secureSession();
 
-		$logger = new Logger('Connexion');
-		$logger->pushHandler(new StreamHandler('./tmp/Connexions.log', Logger::NOTICE));
-		$logger->pushProcessor(new PsrLogMessageProcessor());
-		
-		session_start();
-		if (!isset($_SESSION["errorsAmount"])) {
-			$_SESSION["errorsAmount"] = 0;
-		}
+    $Modele = new \App\Models\Modele();
 
-		if (isset($donnees[0]->id)) {
-			$_SESSION["idVisiteur"] = htmlspecialchars($donnees[0]->id);
-			$visiteurId = htmlspecialchars($donnees[0]->id);
+    $login  = filter_input(INPUT_POST, 'ide', FILTER_SANITIZE_SPECIAL_CHARS);
+    $passwd = $_POST['passwd'] ?? '';
 
-			$resultatHF = $Modele->getVisiteHorsForfait($visiteurId);
-			$resultatFF = $Modele->getVisiteFraisForfait($visiteurId);
-			$data["resultatHF"]=$resultatHF;
-			$data["resultatFF"]=$resultatFF;
+    $donnees = $Modele->getLoginAndMDP($login, $passwd);
 
-			$logger->error('{utilisateur} s\'est connecté avec succès', ['utilisateur' => $visiteurId]);
+    if (!isset($_SESSION["errorsAmount"])) {
+        $_SESSION["errorsAmount"] = 0;
+    }
 
-			echo view('vueConsultation-Frais', $data);
-		} else {
-			$_SESSION["errorsAmount"] += 1;
-			if ($_SESSION["errorsAmount"] >= 5) {
-				$logger->critical('Probabilité de Brute Force. Erreur: {errors}', ['errors' => $_SESSION["errorsAmount"]]);
-			} else {
-				$logger->error('Un utilisateur a tenté de se connecter, mais s\'est trompé. Erreur: {errors}',
-				['errors' => $_SESSION["errorsAmount"]]);
-			}
+    if (!empty($donnees)) {
+        session_regenerate_id(true);
 
-			echo view('vueConnexion');
-		}
+        $_SESSION['idVisiteur'] = (int) $donnees[0]->id;
+        $_SESSION['errorsAmount'] = 0;
+
+        $this->generateTicket();
+
+        return $this->consultation();
+    }
+
+    $_SESSION["errorsAmount"]++;
+
+    echo view('vueConnexion');
 }
+
 
 // Affiche une erreur
 public function erreur($msgErreur) {
@@ -196,7 +237,6 @@ public function erreur($msgErreur) {
 
 //fin de la classe
 }
-
 
 
 ?>
