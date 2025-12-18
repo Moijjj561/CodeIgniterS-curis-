@@ -1,0 +1,64 @@
+#parent_connexion {
+    display: flex;
+    flex-direction: row;
+}
+
+.aside_connexion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40em;
+    height: 100vh;
+    background: linear-gradient(to right, #0069AA 0%, #007FCD 50%, #03578B 100%);
+    filter: drop-shadow(4px 2px 8px #00000041);
+}
+
+.aside_connexion .Logo_GSB {
+    width: 15rem;
+}
+
+.aside_connexion .logo_doc {
+    width: 35rem;
+}
+
+.connexion_forms {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.form_connexion {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.text_forms{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5px;
+}
+
+.connexion_forms .title_forms {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.connexion_forms .subtitle_forms {
+    font-size: 1.5rem;
+    padding-left: 4.75rem;
+}
+
+.connexion_forms .input_forms {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+}
+
+.connexion_forms .input_forms .user, .psswd_user {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 1.5rem 0;
+}

@@ -1,0 +1,100 @@
+CRITICAL - 2025-10-09 08:25:56 --> Undefined array key "idVisiteur"
+in APPPATH\Controllers\Controleur.php on line 88.
+ 1 APPPATH\Controllers\Controleur.php(88): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "idVisiteur"', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Controllers\\Controleur.php', 88)
+ 2 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 08:28:10 --> Undefined variable $visiteurId
+in APPPATH\Controllers\Controleur.php on line 91.
+ 1 APPPATH\Controllers\Controleur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visiteurId', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Controllers\\Controleur.php', 91)
+ 2 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 08:28:13 --> Undefined variable $visiteurId
+in APPPATH\Controllers\Controleur.php on line 91.
+ 1 APPPATH\Controllers\Controleur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visiteurId', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Controllers\\Controleur.php', 91)
+ 2 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:04:04 --> Undefined variable $quantite
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 88.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(88): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $quantite', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 88)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(74): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:21:28 --> Call to a member function getResult() on bool
+in APPPATH\Models\Modele.php on line 102.
+ 1 APPPATH\Controllers\Controleur.php(47): App\Models\Modele->getValuesLigneFraisHorsForfait('f21', '202510', 'Test', '09/10/2025', '1000')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:23:53 --> date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given
+in APPPATH\Controllers\Controleur.php on line 46.
+ 1 APPPATH\Controllers\Controleur.php(46): date_format('10/10/2025', 'Y-m-d')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:24:47 --> date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given
+in APPPATH\Controllers\Controleur.php on line 46.
+ 1 APPPATH\Controllers\Controleur.php(46): date_format('10/10/2025', 'Y-m-d')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:24:59 --> date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given
+in APPPATH\Controllers\Controleur.php on line 46.
+ 1 APPPATH\Controllers\Controleur.php(46): date_format('2025-10-09', 'Y-m-d')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:25:39 --> date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): date_format('2025-10-09', 'Y-m-d')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:25:50 --> date_format(): Argument #1 ($object) must be of type DateTimeInterface, string given
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): date_format('2025-10-09', 'Y-m-d')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:28:06 --> Undefined variable $date
+in APPPATH\Controllers\Controleur.php on line 49.
+ 1 APPPATH\Controllers\Controleur.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $date', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Controllers\\Controleur.php', 49)
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-09 09:28:49 --> Call to a member function getResult() on bool
+in APPPATH\Models\Modele.php on line 102.
+ 1 APPPATH\Controllers\Controleur.php(47): App\Models\Modele->getValuesLigneFraisHorsForfait('f21', '202510', '1', '2025-10-09', '1')
+ 2 APPPATH\Controllers\Controleur.php(20): App\Controllers\Controleur->updateFraisHorsForfait()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

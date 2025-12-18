@@ -1,0 +1,404 @@
+CRITICAL - 2025-10-08 10:46:33 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:46:39 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:46:43 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:48:37 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:48:47 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:49:13 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:49:14 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:49:14 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:49:14 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 10:49:14 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 11:06:28 --> Undefined property: stdClass::$idFraisForfait
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 91.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(91): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idFraisForfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 91)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(54): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:26 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:26 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:37 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:37 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:38 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:38 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:38 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:38 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:38 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:38 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:08:39 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:08:39 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:09:00 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:09:01 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:09:03 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:09:03 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:09:12 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:09:12 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:10:55 --> mysqli_sql_exception: Unknown column 'idFraisForfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT idFraisF...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT idFraisF...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT idFraisF...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisF...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:10:55 --> Unknown column 'idFraisForfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT idFraisForfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:11:23 --> mysqli_sql_exception: Unknown column 'lignefraisforfait' in 'field list' in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT lignefra...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT lignefra...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT lignefra...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT lignefra...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:11:23 --> Unknown column 'lignefraisforfait' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT lignefraisforfait AS idFraisForfait, libelle, montant FROM fraisforfait')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-10-08 11:11:47 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(idFraisForfait, libelle, montant)' at line 1 in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM l...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM l...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM l...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT * FROM l...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-10-08 11:11:47 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(idFraisForfait, libelle, montant)' at line 1
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(43): CodeIgniter\Database\BaseConnection->query('SELECT * FROM lignefraisforfait(idFraisForfait, libelle, montant)')
+ 2 APPPATH\Controllers\Controleur.php(50): App\Models\Modele->getFraisForfaitAll()
+ 3 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-10-08 15:20:54 --> Undefined array key "mois"
+in APPPATH\Controllers\Controleur.php on line 64.
+ 1 APPPATH\Controllers\Controleur.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "mois"', 'C:\\wamp64\\www\\CodeIgniter2\\CodeIgniter\\app\\Controllers\\Controleur.php', 64)
+ 2 APPPATH\Controllers\Controleur.php(24): App\Controllers\Controleur->consultation()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

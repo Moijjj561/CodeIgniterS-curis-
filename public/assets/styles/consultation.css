@@ -1,0 +1,229 @@
+/* Structure principale */
+#parent_consultation {
+  display: flex;
+  flex-direction: row;
+  background-color: #094785;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.aside_consultation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 14em;
+  height: 96.5vh;
+  background-color: #1c87d8;
+  filter: drop-shadow(4px 2px 8px #00000041);
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.aside_consultation .logo_GSB {
+  width: 10rem;
+}
+
+.aside_consultation .side_bar {
+  display: flex;
+  flex-direction: column;
+}
+
+.aside_consultation .link_side_bar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style-type: none;
+  padding: 0;
+}
+
+.aside_consultation .link_page,
+.link_page_2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.25rem;
+  color: white;
+  text-decoration: none;
+}
+
+.aside_consultation .link_page_2 {
+  color: rgba(236, 236, 236, 0.7);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Section principale */
+.principal_section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: white;
+  padding: 20px 20px 5px 20px;
+}
+
+.titre_principal {
+  margin-bottom: 10px;
+}
+
+.title_consultation {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 3rem;
+  margin-bottom: 5px;
+}
+
+.subtitle_consultation {
+  font-size: 18px;
+  margin-left: 40px;
+}
+
+/* Section sélection du mois */
+.selection_mois {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #0077b6;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.selection_mois h2 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.date_input {
+  padding: 8px;
+  border: none;
+  border-radius: 1rem;
+  background-color: #ececec50;
+  width: 200px;
+  color: #00000041;
+}
+
+.fiches_title_section {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Section des fiches */
+.fiches_section {
+  background-color: #0077b6;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.fiches_title,
+.table_title {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.table_title {
+  font-size: 18px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+  color: white;
+  text-align: center;
+}
+/* Tableaux */
+
+.frais_table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.frais_table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.159);
+}
+
+.frais_table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.frais_table thead {
+  background-color: #00000025;
+}
+
+.hors_forfaits_body {
+  max-height: 140px;
+  overflow: scroll;
+}
+
+/* Styles pour la scrollbar */
+
+.hors_forfaits_body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.hors_forfaits_body::-webkit-scrollbar-track {
+  background: none;
+}
+
+.hors_forfaits_body::-webkit-scrollbar-thumb {
+  background: #005888;
+  border-radius: 5px;
+}
+
+.hors_forfaits_body::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+/* État des frais */
+.etat_valide {
+  color: #4caf50;
+}
+
+.etat_en_cours {
+  color: #ffc107;
+}
+
+.btns_suppr {
+  padding-left: 5%;
+}
+
+/* Styles pour les boutons */
+.btn_valider[type="submit"] {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #a1d6ff;
+  color: #333;
+}
+
+/* Bouton d'action */
+.btn_action {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.btn_action:hover {
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #parent_consultation {
+    flex-direction: column;
+  }
+
+  .aside_consultation {
+    width: 100%;
+    height: auto;
+  }
+
+  .frais_table {
+    display: block;
+    overflow-x: auto;
+  }
+}

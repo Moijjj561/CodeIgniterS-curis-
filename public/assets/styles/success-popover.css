@@ -1,0 +1,67 @@
+.success-popover {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 9999;
+  max-width: 400px;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+}
+
+.success-popover.visible {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.success-popover.closing {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.success-popover-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #22c55e;
+}
+
+.success-popover-icon {
+  flex-shrink: 0;
+  color: #22c55e;
+}
+
+.success-popover-message {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.success-popover-close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-popover-close:hover {
+  background-color: #f3f4f6;
+}
+
+.success-popover-close svg {
+  width: 16px;
+  height: 16px;
+}

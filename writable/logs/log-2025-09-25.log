@@ -1,0 +1,378 @@
+CRITICAL - 2025-09-25 08:00:07 --> Undefined array key ""
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key ""', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 08:26:01 --> Undefined array key ""
+in APPPATH\Controllers\Controleur.php on line 49.
+ 1 APPPATH\Controllers\Controleur.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key ""', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 49)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 08:26:27 --> Undefined array key ""
+in APPPATH\Controllers\Controleur.php on line 49.
+ 1 APPPATH\Controllers\Controleur.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key ""', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 49)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 08:43:25 --> Undefined property: stdClass::$libelle
+in APPPATH\Views\vueConsultation-Frais.php on line 64.
+ 1 APPPATH\Views\vueConsultation-Frais.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$libelle', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php', 64)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueConsultation-Frais', [], true)
+ 5 APPPATH\Controllers\Controleur.php(79): view('vueConsultation-Frais', [...])
+ 6 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 08:51:14 --> Undefined property: stdClass::$idfraisforfait
+in APPPATH\Views\vueConsultation-Frais.php on line 96.
+ 1 APPPATH\Views\vueConsultation-Frais.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idfraisforfait', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php', 96)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueConsultation-Frais', [], true)
+ 5 APPPATH\Controllers\Controleur.php(79): view('vueConsultation-Frais', [...])
+ 6 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 08:52:00 --> Undefined property: stdClass::$idvisiteur
+in APPPATH\Views\vueConsultation-Frais.php on line 99.
+ 1 APPPATH\Views\vueConsultation-Frais.php(99): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$idvisiteur', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php', 99)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueConsultation-Frais', [], true)
+ 5 APPPATH\Controllers\Controleur.php(79): view('vueConsultation-Frais', [...])
+ 6 APPPATH\Controllers\Controleur.php(27): App\Controllers\Controleur->testConnexion()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:17:45 --> Undefined variable $currentMonthName
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 38.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $currentMonthName', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(53): view('vueRenseignement-Visiteur')
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:21:23 --> Undefined variable $currentMonthName
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 38.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $currentMonthName', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 38)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(53): view('vueRenseignement-Visiteur')
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:33:59 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 81.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 81)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(53): view('vueRenseignement-Visiteur')
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:42:42 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 81.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(81): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 81)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(53): view('vueRenseignement-Visiteur')
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:47:56 --> Undefined array key "repas"
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 64.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "repas"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 64)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(53): view('vueRenseignement-Visiteur')
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 12:53:21 --> Undefined variable $fraisForfaitises
+in APPPATH\Controllers\Controleur.php on line 66.
+ 1 APPPATH\Controllers\Controleur.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 66)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:14:46 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:17:36 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:17:45 --> Too few arguments to function App\Models\Modele::getFraisForfait(), 0 passed in C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php on line 47 and exactly 1 expected
+in APPPATH\Models\Modele.php on line 40.
+ 1 APPPATH\Controllers\Controleur.php(47): App\Models\Modele->getFraisForfait()
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:17:56 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:18:44 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:22:40 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:25:43 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:25:49 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:44:42 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:45:00 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:45:08 --> Undefined array key "statToLoad"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "statToLoad"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 13:49:58 --> Undefined array key "id"
+in APPPATH\Controllers\Controleur.php on line 47.
+ 1 APPPATH\Controllers\Controleur.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 47)
+ 2 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:15:59 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 85.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(85): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 85)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:41 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:47 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:48 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:48 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:48 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:16:49 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:17:37 --> Undefined array key "REP"
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 95.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "REP"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:26:44 --> Undefined variable $fraisForfaitises
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 99.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(99): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $fraisForfaitises', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 99)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:28:48 --> Undefined variable $repas
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 92.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $repas', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 92)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:28:52 --> Undefined variable $repas
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 92.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $repas', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 92)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:29:02 --> syntax error, unexpected token "||", expecting "->" or "?->" or "{" or "["
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 92.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 3 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 4 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-25 14:29:10 --> Undefined variable $repas
+in APPPATH\Views\vueRenseignement-Visiteur.php on line 92.
+ 1 APPPATH\Views\vueRenseignement-Visiteur.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $repas', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php', 92)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueRenseignement-Visiteur.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueRenseignement-Visiteur', [], true)
+ 5 APPPATH\Controllers\Controleur.php(51): view('vueRenseignement-Visiteur', [...])
+ 6 APPPATH\Controllers\Controleur.php(21): App\Controllers\Controleur->renseignement()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

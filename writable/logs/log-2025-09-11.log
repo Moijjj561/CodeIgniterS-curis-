@@ -1,0 +1,374 @@
+CRITICAL - 2025-09-11 07:25:56 --> Invalid file: "connexion.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('connexion.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('connexion', [], true)
+ 3 APPPATH\Controllers\Controleur.php(69): view('connexion')
+ 4 APPPATH\Controllers\Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 07:33:27 --> Invalid file: "connexion.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('connexion.php')
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('connexion', [], true)
+ 3 APPPATH\Controllers\Controleur.php(69): view('connexion')
+ 4 APPPATH\Controllers\Controleur.php(33): App\Controllers\Controleur->accueil()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 07:57:16 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 07:57:16 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 07:59:29 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('aaaaa', 'bcd')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 07:59:29 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('aaaaa', 'bcd')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:02:21 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinckaa', 'mpb3ta')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:02:21 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinckaa', 'mpb3ta')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:02:36 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:02:36 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:23:17 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:23:17 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:23:20 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:23:20 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:30:07 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:30:07 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:30:39 --> Undefined variable $donnees
+in APPPATH\Controllers\Controleur.php on line 90.
+ 1 APPPATH\Controllers\Controleur.php(90): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $donnees', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 90)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:31:22 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:31:22 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:32:31 --> mysqli_sql_exception: Table 'monblog.lignefraishorsforfait' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM l...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM l...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM l...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM l...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:32:31 --> Table 'monblog.lignefraishorsforfait' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM lignefraishorsforfait')
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:32:34 --> mysqli_sql_exception: Table 'monblog.lignefraishorsforfait' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM l...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM l...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM l...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM l...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:32:34 --> Table 'monblog.lignefraishorsforfait' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM lignefraishorsforfait')
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:36:03 --> mysqli_sql_exception: Table 'monblog.lignefraishorsforfait' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM l...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM l...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM l...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM l...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:36:03 --> Table 'monblog.lignefraishorsforfait' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM lignefraishorsforfait')
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:36:07 --> mysqli_sql_exception: Table 'monblog.lignefraishorsforfait' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM l...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM l...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM l...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM l...')
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:36:07 --> Table 'monblog.lignefraishorsforfait' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(54): CodeIgniter\Database\BaseConnection->query('SELECT * FROM lignefraishorsforfait')
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLigneFraisHorsForfait()
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-11 08:36:37 --> mysqli_sql_exception: Table 'monblog.visiteur' doesn't exist in C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\wamp64\www\CodeIgniter\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT * FROM v...', 0)
+#1 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 C:\wamp64\www\CodeIgniter\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 C:\wamp64\www\CodeIgniter\app\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...', Array)
+#4 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+#5 C:\wamp64\www\CodeIgniter\app\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+#6 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(915): App\Controllers\Controleur->index()
+#7 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+#8 C:\wamp64\www\CodeIgniter\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\CodeIgniter\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-09-11 08:36:37 --> Table 'monblog.visiteur' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 APPPATH\Models\Modele.php(69): CodeIgniter\Database\BaseConnection->query('SELECT * FROM visiteur WHERE login = ? AND mdp = ?', [...])
+ 2 APPPATH\Controllers\Controleur.php(82): App\Models\Modele->getLoginAndMDP('jfinck', 'mpb3t')
+ 3 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:38:37 --> Attempt to read property "id" on array
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:39:00 --> Attempt to read property "nom" on array
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nom" on array', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:39:32 --> Attempt to read property "ID" on array
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "ID" on array', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:39:49 --> Undefined array key "id"
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:39:57 --> Undefined array key "ID"
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "ID"', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:42:23 --> Undefined variable $mois_initial
+in APPPATH\Views\vueConsultation-Frais.php on line 47.
+ 1 APPPATH\Views\vueConsultation-Frais.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mois_initial', 'C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php', 47)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\wamp64\\www\\CodeIgniter\\app\\Views\\vueConsultation-Frais.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('vueConsultation-Frais', [], true)
+ 5 APPPATH\Controllers\Controleur.php(86): view('vueConsultation-Frais')
+ 6 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-11 08:42:34 --> Undefined array key 0
+in APPPATH\Controllers\Controleur.php on line 84.
+ 1 APPPATH\Controllers\Controleur.php(84): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\wamp64\\www\\CodeIgniter\\app\\Controllers\\Controleur.php', 84)
+ 2 APPPATH\Controllers\Controleur.php(31): App\Controllers\Controleur->testConnexion()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Controleur->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Controleur))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

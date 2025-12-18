@@ -1,0 +1,250 @@
+/* Styles existants */
+#parent_renseignement {
+  display: flex;
+  flex-direction: row;
+  background-color: #094785;
+  min-height: 100vh;
+}
+
+/* Application du style pour la side bar avec tout ses liens */
+.aside_renseignement {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 16em;
+  height: 96.5vh;
+  background-color: #1c87d8;
+  filter: drop-shadow(4px 2px 8px #00000041);
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.aside_renseignement .logo_GSB {
+  width: 10rem;
+}
+
+.aside_renseignement .side_bar {
+  display: flex;
+  flex-direction: column;
+}
+
+.aside_renseignement .link_side_bar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style-type: none;
+  padding: 0;
+}
+
+.aside_renseignement .link_page,
+.link_page_2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.2rem;
+  color: white;
+  text-decoration: none;
+}
+
+.aside_renseignement .link_page_2 {
+  color: rgba(236, 236, 236, 0.7);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Application du style pour la section principal, ainsi que les titres ect.. */
+.principal_section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: white;
+}
+
+.principal_section .titre_principal {
+  display: flex;
+  flex-direction: column;
+}
+
+.principal_section .title_renseignement {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0 0 1rem;
+  font-weight: bolder;
+  gap: 1rem;
+  margin: 0;
+}
+
+.principal_section .subtitle_renseignement {
+  padding: 0 0 0 3.25rem;
+  font-size: 1.5rem;
+  margin: 5px 0;
+}
+
+.subtitle_renseignement-warn {
+  padding: 15rem 0 0 0 ;
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 5px 0;
+  color: #cb0000;
+}
+
+.frais_container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 1rem 0.5rem 1rem;
+}
+
+.frais_box {
+  background-color: #0077b6;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.frais_title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+/* Styles pour le formulaire des frais hors forfaits */
+
+::placeholder {
+  color: #ecececbd;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.frais_box_hors_forfait {
+  height: 20rem;
+  background-color: #0077b6;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.frais_form {
+  width: 100%;
+  padding-bottom: 15px;
+}
+
+.form_inputs {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.form_input {
+  padding: 8px;
+  border: none;
+  border-bottom: 1px solid whitesmoke;
+  flex: 1;
+  width: 5rem;
+}
+
+.title_frais_affichage {
+  padding-bottom: 15px;
+}
+
+.frais_list {
+  max-height: 160px;
+  overflow-y: scroll;
+  padding-right: 5px;
+}
+
+/* Styles pour la scrollbar */
+
+.frais_list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.frais_list::-webkit-scrollbar-track {
+  background: none;
+}
+
+.frais_list::-webkit-scrollbar-thumb {
+  background: #005888;
+  border-radius: 5px;
+}
+
+.frais_list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.frais-item {
+  display: flex;
+  justify-content: space-between;
+  color: black;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #a1d6ff;
+  border-radius: 5px;
+}
+
+/* Styles pour le tableau des frais forfaitisés */
+.frais_table_container {
+  width: 100%;
+}
+
+.frais_table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.frais_table th,
+.frais_table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.frais_table th {
+  font-weight: bold;
+}
+
+.qte_input {
+  width: 60px;
+  padding: 5px;
+  border: none;
+  border-bottom: 1px solid whitesmoke;
+  text-align: right;
+}
+
+.btn_container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Styles pour les boutons */
+.btn_valider {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #a1d6ff;
+  color: #333;
+}
+
+.btn_full {
+  width: 100%;
+  padding: 10px;
+}
+
+.message {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+.success {
+  margin: 15px;
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.error {
+  margin: 15px;
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
